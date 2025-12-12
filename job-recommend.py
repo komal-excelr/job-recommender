@@ -17,7 +17,7 @@ st.markdown(
     }
     .stButton>button {
         background-color: #2c3e50;
-        color: white;
+        color: black;
         padding: 0.5rem 1rem;
         border: none;
         border-radius: 10px;
@@ -57,3 +57,4 @@ if st.button("Get Recommendations"):
             st.write(f"• {job}")
     else:
         st.warning("⚠️ Please enter your skills or resume content.")
+
