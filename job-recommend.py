@@ -14,10 +14,11 @@ st.markdown(
     }
     textarea, .stTextInput > div > div {
         border-radius: 10px;
+        color:black;
     }
     .stButton>button {
         background-color: #2c3e50;
-        color: black;
+        color: white;
         padding: 0.5rem 1rem;
         border: none;
         border-radius: 10px;
@@ -57,4 +58,5 @@ if st.button("Get Recommendations"):
             st.write(f"• {job}")
     else:
         st.warning("⚠️ Please enter your skills or resume content.")
+
 
