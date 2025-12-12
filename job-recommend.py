@@ -3,7 +3,7 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
-st.set_page_config(page_title="Job Recommender", layout="centered", color="black")
+st.set_page_config(page_title="Job Recommender", layout="centered")
 
 # 🎨 Add background and button styling
 st.markdown(
@@ -58,6 +58,7 @@ if st.button("Get Recommendations"):
             st.write(f"• {job}")
     else:
         st.warning("⚠️ Please enter your skills or resume content.")
+
 
 
 
